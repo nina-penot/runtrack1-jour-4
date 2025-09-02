@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Menu déroulant CSS3</title>
+    <style>
+        /* Style du menu principal */
+        nav {
+            background: #424242;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            position: relative;
+            /* nécessaire pour le sous-menu */
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 12px 10px;
+            color: #ffffff;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            background: #c85b5b;
+        }
+
+        /* Style du sous-menu */
+        nav ul li ul {
+            display: none;
+            /* caché par défaut */
+            position: absolute;
+            top: 100%;
+            /* sous le parent */
+            left: 0;
+            background: #5dc9ff;
+            min-width: 150px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li ul li a {
+            padding: 10px 15px;
+            color: #fff;
+            white-space: nowrap;
+            /* évite que ça coupe */
+        }
+
+        nav ul li ul li a:hover {
+            background: #48ff10;
+        }
+
+        /* Apparition au survol */
+        nav ul li:hover ul {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#">Accueil</a></li>
+            <li>
+                <a href="#">Services ▾</a>
+                <ul>
+                    <li><a href="#">Création site web</a></li>
+                    <li><a href="https://tigerarainbowra.carrd.co">Design graphique</a></li>
+                    <li><a href="#">SEO</a></li>
+                </ul>
+            </li>
+            <li><a href="#">À propos</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+</body>
+
+</html>

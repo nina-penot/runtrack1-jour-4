@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html>
+
+<!-- Votre "head" ici -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Si vous utilisez le dossier css et le fichier "mon css", retirez les flèches commentaire ci-dessous -->
+    <link rel="stylesheet" href="assets/css/laplateforme.css">
+    <title>Nouveau site de la Plateforme</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/ORDINATEUR_BLEU-150x150.webp">
+</head>
+
+<!-- Votre "body" ici -->
+
+<body>
+    <a href="accueil.html">
+        <header>
+            <img src="assets/images/logo_laplateforme_bleu3.png" alt="La pLateforme" height="30%" width="30%">
+        </header>
+    </a>
+
+    <!-- Make a menu -->
+    <nav>
+        <ul>
+            <li style="padding: 12px 10px;">La Plateforme
+                <ul>
+                    <li><a href="accueil.html">Acceuil</a></li>
+                    <li><a href="qui-sommes-nous.html">Qui sommes-nous?</a></li>
+                </ul>
+            </li>
+            <li style="padding: 12px 10px;">Les Formations
+                <ul>
+                    <li><a href="ai-school.html">AI School</a></li>
+                    <li><a href="coding-school.html">Coding School</a></li>
+                    <li><a href="cyber-security-school.html">Cybersecurity School</a></li>
+                    <li><a href="Innovation-Lab.html">Innovation Lab</a></li>
+                    <li><a href="executive-education.html">Executive Education</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Make a two columns grid -->
+    <div class="TwoBlocks">
+        <!-- Text to the left -->
+        <div class="Block_Left">
+
+            <!-- Text -->
+            <div class="LargeWhiteTitle">Vous souhaitez nous contacter?</div>
+            <div class="SmallWhiteText">
+                Remplissez le formulaire ci-contre.
+            </div>
+
+        </div>
+
+        <!-- Contact form -->
+        <div class="Block_Right">
+            <div class="ContactBox">
+                <h2 class="ContactTitle">Contact</h2>
+                <!-- input prenom -->
+                <label class="ContactText" for="prénom">Votre Prénom</label>
+                <input type="text" id="prénom" name="prénom" placeholder="Votre prénom..." required>
+                <!-- input nom -->
+                <label class="ContactText" for="nom">Votre Nom</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom..." required>
+
+                <!-- Place email and phone next to each other -->
+                <div class="PhoneEmail">
+                    <!-- input email -->
+                    <div class="PhoneEmail_col">
+                        <label class="ContactText" for="email">Votre Email</label>
+                        <input type="email" id="email" name="email" placeholder="Votre email..." required>
+                    </div>
+                    <!-- input phone number -->
+                    <div class="PhoneEmail_col">
+                        <label class="ContactText" for="phone">Votre Numéro de Téléphone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <!-- menu déroulant des demandes -->
+                <label class="ContactText" for="aide">Votre demande :</label>
+                <select id="aide" name="aide">
+                    <option value="sélection...">Sélection...</option>
+                    <option value="ALAIDE">A L'AIDE!!!</option>
+                    <option value="Question sur ma formation">Question sur ma formation...</option>
+                    <option value="personne">Contacter une personne...</option>
+                </select>
+                <label class="ContactText" for="sujet">Sujet</label>
+                <textarea id="sujet" name="sujet" placeholder="Ecrivez ici..." style="height:200px"></textarea>
+            </div>
+        </div>
+    </div>
+
+    <!-- Grey block at the end of the page before the footer -->
+    <div class="EndBlock">
+
+        <!-- Column 1, socials etc -->
+        <div class="EndBlockrow1">
+            <img src="assets/images/Logo_LaPLateforme_footer.svg" alt="footer_image" height="40px" width="60%">
+            <!-- Links to social media next to each other -->
+            <div class="ImagesTogether2">
+                <a style="margin: 0% 2%;" href="https://www.facebook.com/LaPlateformeIO">
+                    <img class="TinyImage" src="assets/images/Socials/facebook.png" alt="Facebook">
+                </a>
+                <a style="margin: 0% 2%;" href="https://www.instagram.com/LaPlateformeIO/">
+                    <img class="TinyImage" src="assets/images/Socials/instagram.png" alt="Instagram">
+                </a>
+                <a style="margin: 0% 2%;" href="https://www.linkedin.com/school/laplateformeio/">
+                    <img class="TinyImage" src="assets/images/Socials/linkedin.png" alt="Linkedin">
+                </a>
+                <a style="margin: 0% 2%;" href="https://twitter.com/LaPlateformeIO">
+                    <img class="TinyImage" src="assets/images/Socials/twitter.png" alt=" Twitter">
+                </a>
+                <a style="margin: 0% 2%;" href="https://www.youtube.com/c/LaPlateformeIO">
+                    <img class="TinyImage" src="assets/images/Socials/youtube.png" alt="Youtube">
+                </a>
+            </div>
+        </div>
+
+        <!-- Menu "la plateforme" -->
+        <div class="EndBlockrow2">
+            <div class="LinkTitles"><b>La Plateforme</b></div>
+            <p><a class="TextLink" href="accueil.html">Accueil</a></p>
+            <p><a class="TextLink" href="qui-sommes-nous.html">Qui sommes-nous?</a></p>
+        </div>
+
+        <!-- Menu les formations -->
+        <div class="EndBlockrow3">
+            <div class="LinkTitles"><b>Les Formations</b></div>
+            <p><a class="TextLink" href="ai-school.html">AI School</a></p>
+            <p><a class="TextLink" href="coding-school.html">Coding School</a></p>
+            <p><a class="TextLink" href="cyber-security-school.html">Cybersecurity School</a></p>
+            <p><a class="TextLink" href="Innovation-Lab.html">Innovation Lab</a></p>
+            <p><a class="TextLink" href="executive-education.html">Executive Education</a></p>
+        </div>
+
+        <!-- Menu infos contact -->
+        <div class="EndBlockrow4 TextNonLink">
+            <div><b>Informations</b></div>
+            <p>8 rue d’hozier, 13002 Marseille</p>
+            <p>Tel : 04.84.89.43.69</p>
+            <!-- Insert contact button here -->
+            <a class="ContactButton" href="contact.html">CONTACT</a>
+        </div>
+    </div>
+
+    <footer>© La Plateforme - Établissement d'enseignement supérieur technique privé</footer>
+</body>
+
+<!-- Si vous souhaitez utiliser des scripts enlevez les flèches de commentaire ci-dessous -->
+<!-- <script></script> -->
+
+</html>
